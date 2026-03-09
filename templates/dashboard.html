@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h1>Dashboard</h1>
+    <p class="subtitle">Prediction statistics and distribution charts.</p>
+
+    <div class="stats-grid">
+        <article class="mini-card"><h3>Total Predictions</h3><p>{{ stats.total_predictions }}</p></article>
+        <article class="mini-card"><h3>Fake Predictions</h3><p>{{ stats.fake_predictions }}</p></article>
+        <article class="mini-card"><h3>Real Predictions</h3><p>{{ stats.real_predictions }}</p></article>
+    </div>
+
+    <div class="chart-grid">
+        <div class="mini-card">
+            <h3>Pie Chart</h3>
+            <canvas id="pieChart"></canvas>
+        </div>
+        <div class="mini-card">
+            <h3>Bar Chart</h3>
+            <canvas id="barChart"></canvas>
+        </div>
+    </div>
+</section>
+
+<div
+    id="dashboard-data"
+    data-total="{{ stats.total_predictions }}"
+    data-fake="{{ stats.fake_predictions }}"
+    data-real="{{ stats.real_predictions }}"
+></div>
+{% endblock %}

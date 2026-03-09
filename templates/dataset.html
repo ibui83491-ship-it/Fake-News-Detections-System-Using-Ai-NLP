@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h1>Dataset Information</h1>
+    <p class="subtitle">Fake and Real News Dataset from Kaggle</p>
+
+    <div class="stats-grid">
+        <div class="mini-card"><h3>Total Records</h3><p>{{ dataset_stats.total_records }}</p></div>
+        <div class="mini-card"><h3>Fake Samples</h3><p>{{ dataset_stats.fake_count }}</p></div>
+        <div class="mini-card"><h3>Real Samples</h3><p>{{ dataset_stats.real_count }}</p></div>
+    </div>
+
+    <h2>Columns in Dataset</h2>
+    <div class="tags">
+        {% for column in dataset_stats.columns %}
+        <span class="tag">{{ column }}</span>
+        {% endfor %}
+    </div>
+
+    <h2>Source</h2>
+    <p><a href="{{ dataset_stats.source_url }}" target="_blank" rel="noopener noreferrer">Kaggle: Fake and Real News Dataset</a></p>
+</section>
+{% endblock %}

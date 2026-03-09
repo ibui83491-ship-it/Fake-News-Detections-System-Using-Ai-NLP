@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h1>About Fake News Detection</h1>
+    <p>Fake news is intentionally misleading or false information presented as factual reporting. It can spread quickly through social media and digital platforms.</p>
+
+    <h2>Why Fake News Detection Is Important</h2>
+    <p>Fake news can influence public opinion, damage trust in institutions, and cause social confusion. Automated detection helps users evaluate information credibility faster.</p>
+
+    <h2>Project Goal</h2>
+    <p>The goal of this project is to provide a practical and accessible web tool that classifies news text as REAL or FAKE with confidence scores.</p>
+
+    <h2>Technologies Used</h2>
+    <div class="grid-cards">
+        <article class="mini-card"><h3>Python</h3><p>Core language for backend and ML workflow.</p></article>
+        <article class="mini-card"><h3>Flask</h3><p>Lightweight web framework for routing and APIs.</p></article>
+        <article class="mini-card"><h3>Machine Learning</h3><p>Model trained to classify article credibility.</p></article>
+        <article class="mini-card"><h3>TF-IDF</h3><p>Transforms text into weighted numerical features.</p></article>
+        <article class="mini-card"><h3>Logistic Regression</h3><p>Classifier used for REAL/FAKE prediction.</p></article>
+    </div>
+</section>
+{% endblock %}

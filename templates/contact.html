@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h1>Contact</h1>
+    <p class="subtitle">Send a message to the project team.</p>
+
+    {% if confirmation %}
+    <div class="alert {% if 'Thank you' in confirmation %}success{% else %}error{% endif %}">{{ confirmation }}</div>
+    {% endif %}
+
+    <form action="{{ url_for('contact') }}" method="post" class="form-grid">
+        <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+        </div>
+        <div class="full-width">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <div class="full-width">
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+</section>
+{% endblock %}

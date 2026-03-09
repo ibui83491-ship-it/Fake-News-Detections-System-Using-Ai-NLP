@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h1>How It Works</h1>
+    <p class="subtitle">The pipeline below describes how the system processes and classifies news text.</p>
+
+    <div class="pipeline">
+        <div class="pipeline-step"><span class="icon">1</span><p>User enters news text</p></div>
+        <div class="pipeline-arrow">-></div>
+        <div class="pipeline-step"><span class="icon">2</span><p>Text preprocessing</p></div>
+        <div class="pipeline-arrow">-></div>
+        <div class="pipeline-step"><span class="icon">3</span><p>Stopword removal</p></div>
+        <div class="pipeline-arrow">-></div>
+        <div class="pipeline-step"><span class="icon">4</span><p>TF-IDF vectorization</p></div>
+        <div class="pipeline-arrow">-></div>
+        <div class="pipeline-step"><span class="icon">5</span><p>ML model prediction</p></div>
+        <div class="pipeline-arrow">-></div>
+        <div class="pipeline-step"><span class="icon">6</span><p>Output: REAL / FAKE</p></div>
+    </div>
+</section>
+{% endblock %}
